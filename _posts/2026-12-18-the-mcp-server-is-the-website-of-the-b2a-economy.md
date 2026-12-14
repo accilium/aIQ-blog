@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The MCP Server Is the Website of the B2A Economy"
-date: 2026-12-13
+date: 2026-12-18
 author: Maximilian
 ---
 
